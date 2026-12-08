@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/
+backups/
+samples/*.compare.md
+# Excerpts and pictures of the book being read: not ours to publish.
+reports/
+.claude/
+*.log
