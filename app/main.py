@@ -88,7 +88,7 @@ class Focus(BaseModel):
     page: int
 
 
-SHELVES = ("reading", "want", "paused")
+SHELVES = ("reading", "want", "paused", "readed")
 
 
 class BookChange(BaseModel):

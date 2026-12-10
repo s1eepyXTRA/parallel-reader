@@ -6,7 +6,7 @@ import datetime as dt
 from . import store
 
 GOAL = 5                    # pages for a day to count
-LEVELS = (5, 15, 30, 50)    # calendar shades
+LEVELS = (5, 10, 20, 40)    # calendar shades
 CALENDAR_DAYS = 371         # 53 weeks
 HISTORY_DAYS = 30
 # A reading day runs from 5 in the morning to 5 the next morning: pages read after midnight, before

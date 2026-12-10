@@ -192,7 +192,7 @@ function bookItem(book) {
 
 /* ---------- shelves ---------- */
 
-const SHELVES = [["reading", "Читаю"], ["want", "Хочу прочитать"], ["paused", "Отложено"]];
+const SHELVES = [["reading", "Читаю"], ["want", "Хочу прочитать"], ["paused", "Отложено"], ["readed", "Прочитано"]];
 const SHELF_KEY = "parallel.shelf";
 
 function currentShelf() {
@@ -216,9 +216,14 @@ function renderLibraryBooks(books) {
   const onShelf = books.filter((b) => b.shelf === shelf);
   renderBooks($("recent"), onShelf);
   $("shelf-empty").hidden = onShelf.length > 0;
-  $("shelf-empty").textContent = shelf === "want"
-    ? "Здесь пока пусто. Полку книги можно выбрать на её карточке."
-    : shelf === "paused" ? "Отложенных книг нет." : "Сейчас ничего не читается. Откройте книгу или выберите для неё полку «Читаю».";
+  $("shelf-empty").textContent = 
+    shelf === "want"
+      ? "Здесь пока пусто. Полку книги можно выбрать на её карточке."
+      : shelf === "paused" 
+        ? "Отложенных книг нет."
+        : shelf === 'readed' 
+          ? 'Прочитанных книг пока нет.'
+          : 'Сейчас ничего не читается. Откройте книгу или выберите для неё полку «Читаю».';
 }
 
 function renderSidebarBooks(books) {
